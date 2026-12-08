@@ -6,7 +6,7 @@
 
 최근 KIT 내에 확진자가 다수 발생하고 있다. 불안에 떠는 많은 사람들에게 교내 코로나 경향을 한눈에 알려주고자 한다.
 
-- 서비스 주소: https://djaxodnjs1234.github.io/KITCorona/ (단축 주소: https://url.kr/sxldyp)
+- 접속 링크: **https://djaxodnjs1234.github.io/KITCorona/**
 - 데이터 기간: 2022.03.01 ~ 2022.03.18
 
 ## 주요 기능
@@ -15,11 +15,12 @@
 - **7일간 교내 확진자 수**: 최근 7일간 교내 확진자 합계
 - **교내 확진자 그래프**: 확진자가 발표된 최근 7일의 추이 (Chart.js)
 - **확진자 일일 업데이트**: 날짜별 교내 확진자 표
+- **반응형 화면**: PC에서는 그래프와 표를 나란히, 모바일에서는 한 줄로 쌓아서 표시
 
 ## 기술 스택
 
 - HTML / CSS / JavaScript (빌드 과정 없는 정적 페이지)
-- [SB Admin 2](https://startbootstrap.com/theme/sb-admin-2) (Bootstrap 4) 템플릿
+- [SB Admin 2](https://startbootstrap.com/theme/sb-admin-2) (Bootstrap 4) 템플릿 + 커스텀 스타일(`css/kitcorona.css`)
 - [Chart.js](https://www.chartjs.org/) 2.9
 - GitHub Pages 배포 (`main` 브랜치 루트)
 

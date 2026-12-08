@@ -1,5 +1,5 @@
 // Set new default font family and font color to mimic Bootstrap's default styling
-Chart.defaults.global.defaultFontFamily = 'Nunito', '-apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif';
+Chart.defaults.global.defaultFontFamily = '"Nunito", "Noto Sans KR", -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 Chart.defaults.global.defaultFontColor = '#858796';
 
 function number_format(number, decimals, dec_point, thousands_sep) {
@@ -36,7 +36,7 @@ for (let data of json_data) {
     break;
   }
   if (data.school_corona !== "-") {
-    date_labels.unshift(data.date.replace('.', '/'));
+    date_labels.unshift(data.date.replace('.', '/').replace(/^0/, ''));
     data_corona.unshift(data.school_corona)
     data_count += 1;
   }
@@ -84,7 +84,8 @@ var myLineChart = new Chart(ctx, {
           drawBorder: false
         },
         ticks: {
-          maxTicksLimit: 7
+          maxTicksLimit: 7,
+          maxRotation: 0
         }
       }],
       yAxes: [{

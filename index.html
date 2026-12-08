@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 
 <head>
 
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
+    <meta name="description" content="금오공과대학교 교내 코로나19 확진자 현황">
     <meta name="author" content="">
     <link rel="shortcut icon" href="img/Techmo.png">
     <link rel="icon" href="img/Techmo.png">
@@ -16,11 +16,15 @@
     <!-- Custom fonts for this template-->
     <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
     <link
-        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        href="https://fonts.googleapis.com/css?family=Nunito:400,600,700,800&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
         rel="stylesheet">
 
     <!-- Custom styles for this template-->
     <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <link href="css/kitcorona.css" rel="stylesheet">
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2MQ51M622"></script>
     <script>
@@ -44,66 +48,66 @@
             <div id="content">
 
                 <!-- Topbar -->
-                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
-                  <div class="col-xl-8 col-lg-7" style="text-align: center;" >
-                          <h1 class="m-0 font-weight-bold text-primary"><strong>KIT Corona</strong></h1>
-                      </div>
-                    <!-- Topbar Navbar -->
-                    <ul class="navbar-nav ml-auto">
-
-                        </li>
-                        <div class="topbar-divider d-none d-sm-block"></div>
-
-                        <!-- Nav Item - User Information -->
-                        <li class="nav-item dropdown no-arrow">
-                            <a class="nav-link dropdown-toggle" href="https://github.com/djaxodnjs1234/KITCorona" id="userDropdown" role="button"
-                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                <span class="mr-2 d-none d-lg-inline text-gray-600 small">GitHub</span>
-                                <img class="img-profile rounded-circle"
-                                    src="img\github.svg" >
-                            </a>
-                            <!-- Dropdown - User Information -->
-                        </li>
-
-                    </ul>
-
+                <nav class="navbar navbar-light bg-white topbar mb-4 static-top shadow">
+                    <div class="container">
+                        <a class="kit-brand" href="./">
+                            <img class="kit-brand-logo" src="img/Techmo.png" alt="">
+                            <span>KIT Corona</span>
+                        </a>
+                        <a class="kit-github" href="https://github.com/djaxodnjs1234/KITCorona" target="_blank"
+                            rel="noopener">
+                            <span class="d-none d-sm-inline mr-2">GitHub</span>
+                            <img class="kit-github-icon" src="img/github.svg" alt="GitHub">
+                        </a>
+                    </div>
                 </nav>
                 <!-- End of Topbar -->
 
                 <!-- Begin Page Content -->
-                <div class="container-fluid">
+                <div class="container">
 
-                    <!-- Content Row -->
+                    <!-- Page Heading -->
+                    <div class="kit-page-header mb-4">
+                        <p class="kit-eyebrow mb-1">금오공과대학교</p>
+                        <h1 class="kit-title mb-1">교내 코로나19 확진자 현황</h1>
+                        <p class="kit-subtitle mb-0">금오톡톡 발표 자료 기준 · 최근 발표 <span class="corona_kumoh_latest_date">-</span></p>
+                    </div>
+
+                    <!-- Summary Cards -->
                     <div class="row">
 
-                        <!-- 최근 교내 확진자 수  -->
-                        <div class="col-xl-3 col-md-4 mb-4">
+                        <!-- 최근 교내 확진자 수 -->
+                        <div class="col-6 mb-4">
                             <div class="card border-left-primary shadow h-100 py-2">
-                                <div class="card-body">
+                                <div class="card-body kit-stat">
                                     <div class="row no-gutters align-items-center">
                                         <div class="col mr-2">
-                                            <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
-                                                최근 교내 확진자 수</div>
-                                            <div class="h5 mb-0 font-weight-bold text-gray-800">
-                                                <dev class="corona_kumoh_latest">0</dev>명
-                                            </div><!--xodnjs-->
+                                            <div class="kit-stat-label text-primary mb-1">최근 교내 확진자 수</div>
+                                            <div class="kit-stat-value text-gray-800">
+                                                <span class="corona_kumoh_latest">0</span>명
+                                            </div>
+                                        </div>
+                                        <div class="col-auto d-none d-md-block">
+                                            <i class="fas fa-virus fa-2x text-gray-300"></i>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 7일간 확진자 수 -->
-                        <div class="col-xl-3 col-md-4 mb-4">
+                        <!-- 7일간 교내 확진자 수 -->
+                        <div class="col-6 mb-4">
                             <div class="card border-left-success shadow h-100 py-2">
-                                <div class="card-body">
+                                <div class="card-body kit-stat">
                                     <div class="row no-gutters align-items-center">
                                         <div class="col mr-2">
-                                            <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
-                                                7일간 교내 확진자 수</div>
-                                            <div class="h5 mb-0 font-weight-bold text-gray-800">
-                                                <dev class="seven_days_corona_in_school">0</dev>명
-                                            </div><!--xodnjs-->
+                                            <div class="kit-stat-label text-success mb-1">7일간 교내 확진자 수</div>
+                                            <div class="kit-stat-value text-gray-800">
+                                                <span class="seven_days_corona_in_school">0</span>명
+                                            </div>
+                                        </div>
+                                        <div class="col-auto d-none d-md-block">
+                                            <i class="fas fa-calendar-week fa-2x text-gray-300"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -111,19 +115,18 @@
                         </div>
                     </div>
 
-                    <!-- Content Row -->
-
+                    <!-- Chart & Table -->
                     <div class="row">
 
                         <!-- Area Chart -->
-                        <div class="col-xl-8 col-lg-7">
-                            <div class="card shadow mb-4">
-                                <!-- Card Header - Dropdown -->
-                                <div class="card-header py-3 d-flex flex-row align-items-center justify-content-between">
-                                    <h6 class="m-0 font-weight-bold text-primary"><strong>KIT Corona</strong> | 교내 확진자 그래프</h6>
-
+                        <div class="col-lg-8 mb-4">
+                            <div class="card shadow h-100">
+                                <div class="card-header py-3 d-flex align-items-center justify-content-between">
+                                    <h6 class="m-0 font-weight-bold text-primary">
+                                        <i class="fas fa-chart-line mr-1"></i> 교내 확진자 그래프
+                                    </h6>
+                                    <span class="small text-gray-500">최근 7회 발표</span>
                                 </div>
-                                <!-- Card Body -->
                                 <div class="card-body">
                                     <div class="chart-area">
                                         <canvas id="myAreaChart"></canvas>
@@ -132,47 +135,54 @@
                             </div>
                         </div>
 
-
-                    <!-- Content Row -->
-                    <div class="col-xl-8 col-lg-7">
-                    <div class="card shadow mb-4 ">
-                        <div class="card-header py-3">
-                            <h6 class="m-0 font-weight-bold text-primary"><strong>KIT Corona</strong> | 확진자 일일 업데이트</h6>
-                        </div>
-                        <div class="card-body">
-                            <div class="table-responsive">
-                                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
-                                    <thead>
-                                        <tr>
-                                            <th>날짜</th>
-                                            <th>교내 확진자</th>
-                                        </tr>
-                                    </thead>
-                                    <tfoot>
-                                        <tr>
-                                            <th>날짜</th>
-                                            <th>교내 확진자</th>
-                                        </tr>
-                                    </tfoot>
-                                    <tbody class="corona_data_table"></tbody>
-                                </table>
+                        <!-- Daily Table -->
+                        <div class="col-lg-4 mb-4">
+                            <div class="card shadow h-100">
+                                <div class="card-header py-3">
+                                    <h6 class="m-0 font-weight-bold text-primary">
+                                        <i class="fas fa-table mr-1"></i> 확진자 일일 업데이트
+                                    </h6>
+                                </div>
+                                <div class="card-body p-0">
+                                    <div class="kit-table-scroll">
+                                        <table class="table table-hover text-center mb-0 kit-table" id="dataTable">
+                                            <thead>
+                                                <tr>
+                                                    <th>날짜</th>
+                                                    <th>교내 확진자</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody class="corona_data_table"></tbody>
+                                        </table>
+                                    </div>
+                                </div>
                             </div>
-                          </div>
+                        </div>
+                    </div>
 
+                    <!-- Notice -->
+                    <div class="card border-left-warning shadow mb-4">
+                        <div class="card-body">
+                            <ul class="kit-notice list-unstyled mb-3">
+                                <li>
+                                    <i class="fas fa-phone-alt text-warning"></i>
+                                    <span>코로나19 확진자 또는 접촉 의심자는 학교(478-7068/7119)로 즉시 신고해요</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-head-side-cough text-warning"></i>
+                                    <span>인후통, 콧물, 재채기, 기운 없음 등의 증상이 나타났다면 빠르게 신속항원 검사를 해요</span>
+                                </li>
+                            </ul>
+                            <p class="kit-disclaimer mb-0">
+                                <i class="fas fa-info-circle mr-1"></i>본 사이트에서 제공하는 확진자 수는 금오톡톡에서 제공하는 자료를 기반으로
+                                제작되었으며 공식적인 근거 자료로 활용될 수 없고, 해당 정보 사용/공유로 인해 발생한 문제의 책임은 전적으로 사용자에게 있어요.
+                            </p>
+                        </div>
                     </div>
-                  </div>
+
                 </div>
-                <div class="col-xl-8 col-lg-7">
-                <div class="card shadow mb-4 ">
-                    <div class="card-header py-3" style="margin-top: 0;margin-bottom:1rem;text-align: center;">
-                        <h6 class="m-0 font-weight-bold text-primary mb-3" style="font-size:80%;">*코로나19 확진자 또는 접촉 의심자는 <br>학교(478-7068/7119)로 즉시 신고해요
-                        <h6 class="m-0 font-weight-bold text-primary mb-3" style="font-size:80%;">*인후통, 콧물, 재채기, 기운 없음 등의 증상이<br> 나타났다면
-                          빠르게 신속항원 검사를 해요
-                        <h6 class="m-0 font-weight-bold text-success mb-3" style="font-size:50%;"># 본사이트에서 제공하는 확진자 수는 금오톡톡에서<br>제공하는 자료를 기반으로
-                          제작되었으며 공식적인<br>근거 자료로 활용될 수 없고, 해당 정보 사용/공유로 인해 발생한<br>문제의 책임은 전적으로 사용자에게 있어요
-                    </div>
-                  </div>
-                </div>
+                <!-- End of Page Content -->
+
             </div>
             <!-- End of Main Content -->
 
@@ -180,7 +190,7 @@
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
                     <div class="copyright text-center my-auto">
-                        <span>Kumoh Institute of Techonology &copy; kit 2022</span><br>
+                        <span>Kumoh National Institute of Technology &copy; kit 2022</span><br>
                         <span>Developed by 새내기들</span>
                     </div>
                 </div>
@@ -214,7 +224,6 @@
 
     <!-- Page level custom scripts -->
     <script src="js/demo/chart-area-demo.js"></script>
-    <!-- <script src="js/demo/chart-pie-demo.js"></script> -->
 
     <!-- Data management script -->
     <script type="text/javascript" src="js/data.js"></script>
